@@ -1,4 +1,4 @@
-This page lists CESM paleo simulations that have been performed at IMAU.
+# Paleo simulations
 
 Last Update: 17 December 2020<br>
 Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
