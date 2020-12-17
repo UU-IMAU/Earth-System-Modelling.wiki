@@ -1,4 +1,4 @@
-# EC-Earth 
+# List of EC-Earth simulations
 
 Last Update: November 2020<br>
 Contact Person: Sybren Drijfhout (s.s.drijfhout@uu.nl)
