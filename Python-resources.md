@@ -6,4 +6,4 @@
 
 ## External resources
 
-* Python-based [Course](https://earth-env-data-science.github.io/intro) on data analysis in climate science
+* Python-based [online course](https://earth-env-data-science.github.io/intro) by Ryan Abernathy on data analysis in climate science.
