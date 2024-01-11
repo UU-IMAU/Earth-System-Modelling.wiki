@@ -11,7 +11,7 @@
 
 ## General remarks 
 
-## Simulation data at IMAU 
+[[Simulation data at IMAU]]
 
 ## Overview of past simulations at IMAU
 
