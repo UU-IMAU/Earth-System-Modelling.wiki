@@ -1,7 +1,7 @@
 
 ## Python resources 
 
-[[Python stuff]]
+[[Python resources]]
 
 ## Overview of past simulations
 
