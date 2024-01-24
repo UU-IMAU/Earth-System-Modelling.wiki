@@ -48,22 +48,25 @@ Here you will find resources on
 
 **=> tips for big data sets, parallelisation, workflow optimisation (e.g., interaction gitHUB/Snellius)** 
 
-**=> postprocessing / variable extraction / translating data formats (e.g., binary -> .nc) / regridding / interpolation (e.g., pressure levels) ** 
+**=> postprocessing / variable extraction / translating data formats (e.g., binary -> .nc) / regridding / interpolation (e.g., pressure levels)** 
 
 [[Analysis software and scripts]]
 
 Here you find scripts for specific types of analyses, such as: determining AMOC, tracking hurricanes... 
 
-**=> ideas for content, see that page **
+**=> ideas for content, see that page. Michael had some general packages for quick overview?**
+
+
 
 
 # The CESM model 
 
-here you will find links to manuals, variable lists and so on.
-
-**=> overview, CESM course material from NCAR, variable list, help forum**
-
 [[The CESM Model]]
+
+Here you will find links to manuals, variable lists and so on.
+
+**=> better variable list? check for CESM course material/tutorials**
+
 
 
 
