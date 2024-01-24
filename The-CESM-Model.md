@@ -1,8 +1,22 @@
 The Community Earth System Model (CESM) is the most commonly used Earth System Model at IMAU. 
 
+## Literature 
+
+Standard [Paper](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019MS001916) describing the most recent CESM release (CESM2).
+
+## Manuals and Documentation  
+
+CESM is maintained by NCAR. 
+General overview and documentation is found [here](https://www.cesm.ucar.edu/models/cesm2). The discussion forum is found [here](https://bb.cgd.ucar.edu/cesm/). 
+
+The Ocean component is the [Parallel Ocean Programme](https://www.cesm.ucar.edu/models/pop) (POP), user guide is [here](https://www2.cesm.ucar.edu/models/cesm1.0/pop2/doc/sci/POPRefManual.pdf). The upcoming CESM3 model will [use another ocean component](https://www.cesm.ucar.edu/models/cesm2/ocean), MOM. 
+
+There are two alternative Atmosphere components. 
+The [Community Atmosphere Model](https://www.cesm.ucar.edu/models/cam) / CAM is simpler and (much) cheaper to run, with no stratospheric chemistry). User guide is [here](https://ncar.github.io/CAM/doc/build/html/users_guide/). 
+The [Whole Atmosphere Community Climate Model](https://www2.acom.ucar.edu/gcm/waccm) / WACCM has stratospheric chemistry and higher vertical extent. 
+Both models are similar in their physics, output etc. At IMAU, mostly CAM is used. 
 
 
-## Manuals 
 
 
 ## Other useful links 
