@@ -78,6 +78,10 @@ here you will find links to manuals, variable lists and so on.
 
 [[Simulation data at IMAU]]
 
+Here you will find a list of simulation data generated at IMAU, including contact persons for accessing that data. 
+
 [[Publicly available data]]
 
-**=> climate explorer; add info on downloading chunks of CMIP data smoothly**
+Here you will find links to publicly available ESM data including CMIP data and reanalysis. 
+
+**=> add climate explorer; add info on where on Lorenz the reanalysis data can be found**
