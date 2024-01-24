@@ -9,12 +9,18 @@ Standard [Paper](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019MS
 
 ## Manuals and Documentation  
 
+### General
+
 CESM is maintained by NCAR. 
 General overview and documentation is found [here](https://www.cesm.ucar.edu/models/cesm2). 
 
 The discussion forum is found [here](https://bb.cgd.ucar.edu/cesm/). 
 
+### Ocean
+
 The Ocean component is the [Parallel Ocean Programme](https://www.cesm.ucar.edu/models/pop) (POP), user guide is [here](https://www2.cesm.ucar.edu/models/cesm1.0/pop2/doc/sci/POPRefManual.pdf). The upcoming CESM3 model will [use another ocean component](https://www.cesm.ucar.edu/models/cesm2/ocean), MOM. 
+
+### Atmosphere
 
 There are two alternative Atmosphere components. 
 
