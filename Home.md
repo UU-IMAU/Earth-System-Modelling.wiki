@@ -66,9 +66,11 @@ While python is the preferred language at IMAU, scripts in other languages, such
 
 # The CESM model 
 
-### Manuals and useful links
+here you will find links to manuals, variable lists and so on.
 
-**overview, CESM course material from NCAR, variable list, help forum**
+**=> overview, CESM course material from NCAR, variable list, help forum**
+
+[[The CESM Model]]
 
 
 
@@ -78,4 +80,4 @@ While python is the preferred language at IMAU, scripts in other languages, such
 
 [[Publicly available data]]
 
-**climate explorer; add info on downloading chunks of CMIP data smoothly **
+**=> climate explorer; add info on downloading chunks of CMIP data smoothly**
