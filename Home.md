@@ -20,30 +20,31 @@ While python is the preferred language at IMAU, scripts in other languages, such
 
 # Computational facilities
 
-### Clusters at IMAU 
+[[Clusters at IMAU]]
 
+**=> provide: Link Wiki for Lorenz, if useful also links for Gemini or other places**
 
-**Link Wiki for Lorenz (also Gemini)**
+[[National Supercomputer]]
 
-### National Supercomputer 
-
-**=> Provide info on: login; instructions / sample script for module settings; getting compute node for running heavier analysis; useful links**
+**=> Provide info on: login; instructions / sample script for module settings; getting compute node for running heavier analysis; interaction Snellius / GitHUB, useful links**
 
 # Software and Scripts for data analysis 
 
 ## General 
 
-### Python resources 
-
 [[Python resources]]
 
-**anything useful that is non-python?**
+Here you will find useful material for python, especially in the geosciences. 
+
 **for the python part, add: how to use python (Notebooks) on Snellius and Lorenz**
 
-## (Big) model data handling 
+[[Data handling]] 
 
-**postprocessing / variable extraction / translating data formats (e.g., binary)** 
-**tips for big data sets, parallelisation** 
+Here you will find resources on general data handling (e.g., parallelisation) and ESM model data in particular (e.g., postprocessing, variable extraction, translating data formats). 
+
+**=> tips for big data sets, parallelisation, workflow optimisation (e.g., interaction gitHUB/Snellius)** 
+
+**=> postprocessing / variable extraction / translating data formats (e.g., binary)** 
 
 ## Analysis software and scripts 
 
