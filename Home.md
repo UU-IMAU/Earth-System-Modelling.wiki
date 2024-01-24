@@ -28,6 +28,8 @@ While python is the preferred language at IMAU, scripts in other languages, such
 
 **=> Provide info on: login; instructions / sample script for module settings; getting compute node for running heavier analysis; interaction Snellius / GitHUB, useful links**
 
+
+
 # Software and Scripts for data analysis 
 
 ## General 
@@ -52,6 +54,7 @@ Here you will find resources on
 
 Here you find scripts for specific types of analyses, such as: determining AMOC, tracking hurricanes... 
 
+**=> ideas for content, see that page **
 
 
 # The CESM model 
