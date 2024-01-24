@@ -40,28 +40,17 @@ Here you will find useful material for python, especially in the geosciences.
 
 [[Data handling]] 
 
-Here you will find resources on general data handling (e.g., parallelisation) and ESM model data in particular (e.g., postprocessing, variable extraction, translating data formats). 
+Here you will find resources on 
+* general data handling (e.g., parallelisation)
+* ESM model data in particular (e.g., postprocessing, variable extraction, translating data formats, regridding and interpolation.). 
 
 **=> tips for big data sets, parallelisation, workflow optimisation (e.g., interaction gitHUB/Snellius)** 
 
-**=> postprocessing / variable extraction / translating data formats (e.g., binary)** 
+**=> postprocessing / variable extraction / translating data formats (e.g., binary -> .nc) / regridding / interpolation (e.g., pressure levels) ** 
 
-## Analysis software and scripts 
+[[Analysis software and scripts]]
 
-### general 
-
-**=> eg., interpolation, regridding** 
-**=> downstream analysis tools, e.g., EOFs, significance tests** 
-
-### Atmosphere 
-
-**=> interpolating pressure levels**
-
-### Ocean
-
-### Ice 
-
-### Land 
+Here you find scripts for specific types of analyses, such as: determining AMOC, tracking hurricanes... 
 
 
 
