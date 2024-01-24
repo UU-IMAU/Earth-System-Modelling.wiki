@@ -1,3 +1,23 @@
+# Aim and Use of this repository
+
+## Aim and Use
+
+The overall goal is to provide a go-to point for practical questions related to the use of Earth System Models at IMAU, especially analysing simulations done in-house. This includes, for example, overviews and links for practical matters such as access to and working on the national supercomputer; overview of simulations done at IMAU; and a place to share analysis scripts. 
+
+This site ("Home") provides an overview of the topics for which resources, links and other information is available. 
+
+## Contributing
+
+If you have developed software or analysis scripts that may be useful to other IMAUers, you can share them here. We especially welcome scripts that are of somewhat broader use, for example, a script for computing the mass flux through a user-defined transect would be more broadly applicable than a script correlating the Nino3 index with the (hard-coded) flux between two Indonesian islands. 
+
+Since many of you may have your own GitHUB accounts, and updating several script versions is tedious to infeasible, your contribution can either be put on this repository, or you can provide a link to your own repository. 
+
+While python is the preferred language at IMAU, scripts in other languages, such as Matlab, are welcome too - after all, it is easier to build a script based on an example in a foreign programming language, than starting from scratch. 
+
+**=> Provide INFO: how to technically make contributions: become admitted to this gitHUB site as editor? Mail organisers to put things up?**
+
+
+
 # Computational facilities
 
 ### Clusters at IMAU 
@@ -7,7 +27,7 @@
 
 ### National Supercomputer 
 
-**Provide info on: login; instructions / sample script for module settings; getting compute node for running heavier analysis; useful links**
+**=> Provide info on: login; instructions / sample script for module settings; getting compute node for running heavier analysis; useful links**
 
 # Software and Scripts for data analysis 
 
@@ -29,10 +49,12 @@
 
 ### general 
 
-**eg., interpolation, regridding** 
-**downstream analysis tools, e.g., EOFs, significance tests** 
+**=> eg., interpolation, regridding** 
+**=> downstream analysis tools, e.g., EOFs, significance tests** 
 
 ### Atmosphere 
+
+**=> interpolating pressure levels**
 
 ### Ocean
 
