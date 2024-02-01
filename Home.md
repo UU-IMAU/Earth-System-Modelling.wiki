@@ -46,7 +46,7 @@ Here you will find resources on
 * general data handling (e.g., parallelisation)
 * ESM model data in particular (e.g., postprocessing, variable extraction, translating data formats, regridding and interpolation.). 
 
-**=> tips for big data sets, parallelisation, workflow optimisation (e.g., interaction gitHUB/Snellius)** 
+**=> tips for big data sets, shifting data around (e.g., getting CMIP data to Snellius and/or Lorenz), parallelisation, workflow optimisation (e.g., interaction gitHUB/Snellius)** 
 
 **=> postprocessing / variable extraction / translating data formats (e.g., binary -> .nc) / regridding / interpolation (e.g., pressure levels)** 
 
