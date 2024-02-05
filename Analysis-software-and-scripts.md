@@ -1,6 +1,6 @@
-Here you find scripts for specific types of analyses, such as: determining AMOC, tracking hurricanes... 
+Here you find scripts for specific types of analyses, such as: determining AMOC, tracking hurricanes ... 
 
-## general 
+## General 
 
 **=> downstream analysis tools, e.g., EOFs, significance tests** 
 
@@ -10,7 +10,7 @@ Here you find scripts for specific types of analyses, such as: determining AMOC,
 
 ## Ocean and Sea Ice
 
-**=> e.g., AMOC stuff, heat transport, mass flux through general transect, **
+Calculate the Atlantic, Indo Pacific and Global Meridional Overturning Circulation (MOC) from a POP output file 
 
 ## Ice Sheets
 
