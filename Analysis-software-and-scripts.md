@@ -10,7 +10,8 @@ Here you find scripts for specific types of analyses, such as: determining AMOC,
 
 ## Ocean and Sea Ice
 
-Calculate the Atlantic, Indo Pacific and Global Meridional Overturning Circulation (MOC) from a POP output file 
++ [Calculation of Meridional Overturning Circulations (MOCs) from a POP output file](https://github.com/UU-IMAU/Earth-System-Modelling/tree/master/analysis_tools/ocean/calculate_moc_mht#calculate-moc-and-mht-from-pop-output-files)
++ [Calculation of mean Meridional Heat Transports (MHTs) from a POP output file](https://github.com/UU-IMAU/Earth-System-Modelling/tree/master/analysis_tools/ocean/calculate_moc_mht#calculate-moc-and-mht-from-pop-output-files) 
 
 ## Ice Sheets
 
