@@ -4,8 +4,8 @@ Below, you will find a list of past simulations done at IMAU. The contact person
 
 ## Overview of past simulations at IMAU
 
-[[List of CESM simulations]]
+[[List of CESM simulations]]  - last updated: ≈2020
 
-[[List of CESM simulations paleo]]
+[[List of CESM simulations paleo]] - last updated: ≈2020
 
-[[List of EC Earth simulations]]
+[[List of EC Earth simulations]] - last updated: ≈2020
