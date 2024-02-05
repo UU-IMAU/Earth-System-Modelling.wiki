@@ -1,11 +1,13 @@
 ## Big data, parallelisation... 
 
+Folder in code repository: "bigdata" (but see specific links). 
+
 **=> e.g., DASK; interaction GitHUB/Snellius...**
 
 
 ## Climate model data handling 
 
-.... mostly CESM-focused.
+.... mostly CESM-focused. Folder in code repository: "postprocessing" (but see specific links). 
 
 ### postprocessing, variable extraction
 
