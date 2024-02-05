@@ -22,7 +22,6 @@ While python is the preferred language at IMAU, scripts in other languages, such
 
 [[Clusters at IMAU]]
 
-**=> provide: Link Wiki for Lorenz, if useful also links for Gemini or other places**
 
 [[National Supercomputer]]
 
