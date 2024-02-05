@@ -18,4 +18,7 @@ Access can be requested via Michael Kliphuis.
 
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
 
-* A wiki by the Parcels group, but with much general useful information, is [here](https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-parcels-on-lorenz-or-gemini). 
+&nbsp;
+&nbsp;
+
+A wiki by the Parcels group about how to run Parcels on Lorenz and Gemini, together with more useful information, is [here](https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-parcels-on-lorenz-or-gemini). 
