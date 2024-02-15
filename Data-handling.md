@@ -19,7 +19,7 @@ Folder in code repository: "bigdata" (but see specific links).
 
 ### interpolation, coordinate transformation
 
-* [xgcm](https://xgcm.readthedocs.io/en/latest/index.html) is a python package for working with gridded GCM output, supporting native (e.g., staggered) grids
+* [xgcm](https://xgcm.readthedocs.io/en/latest/index.html) is an xarray-based python package for working with gridded GCM output, supporting native (e.g., staggered) grids
 
 **=> e.g. interpolating atm data to pressure levels**
 
