@@ -12,6 +12,7 @@ Here you find scripts for specific types of analyses, such as: determining AMOC,
 
 + [Calculation of Meridional Overturning Circulations (MOCs) from a POP output file](https://github.com/UU-IMAU/Earth-System-Modelling/tree/master/analysis_tools/ocean/calculate_moc_mht#calculate-moc-and-mht-from-pop-output-files)
 + [Calculation of mean Meridional Heat Transports (MHTs) from a POP output file](https://github.com/UU-IMAU/Earth-System-Modelling/tree/master/analysis_tools/ocean/calculate_moc_mht#calculate-moc-and-mht-from-pop-output-files) 
++ [Calculating the heat budget in POP](https://pop-tools.readthedocs.io/en/latest/examples/CloseHeatBudget_POP2.html) using [cgxm](https://xgcm.readthedocs.io/en/latest/index.html)
 
 ## Ice Sheets
 
