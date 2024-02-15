@@ -30,6 +30,10 @@ The [Whole Atmosphere Community Climate Model](https://www2.acom.ucar.edu/gcm/wa
 
 Both models are similar in their physics, output etc. At IMAU, mostly CAM is used. 
 
+### Sea Ice
+
+CESM uses the CICE model. Documentation, including a scientific user guide, is [here](https://cice-consortium-cice.readthedocs.io/en/cice6.0.0.alpha/index.html). 
+
 
 ### Coupler
 
