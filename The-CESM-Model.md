@@ -31,7 +31,9 @@ The [Whole Atmosphere Community Climate Model](https://www2.acom.ucar.edu/gcm/wa
 Both models are similar in their physics, output etc. At IMAU, mostly CAM is used. 
 
 
+### Coupler
 
+CESM uses a coupler [CIME](https://github.com/ESMCI/cime). A user guide is [here](https://esmci.github.io/cime/versions/master/html/index.html), but unfortunately it gives very little description on the actual physics (e.g., ocean-atmosphere fluxes). A scientific guide of the coupler of a _much_ older CESM version is [here](https://github.com/CICE-Consortium/CICE/blob/main/doc/PDF/KL_NCAR2002.pdf).
 
 ## Other useful links 
 
