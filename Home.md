@@ -87,3 +87,4 @@ Here you will find links to publicly available ESM data including CMIP data and 
 # Various practical issues
 
 Best Open Science practices for working with GitHUB repositories were discussed in [Meeting 1](https://github.com/UU-IMAU/Earth-System-Modelling/tree/master/ESM_for_Lunch_meetings/Meeting_1). 
+A UU tool for assessing the FAIRness (FAIR = Findable, Accessible, Interoperable, and Reusable) can be found [here](Accessible, Interoperable, and Reusable). 
