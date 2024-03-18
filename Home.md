@@ -82,3 +82,8 @@ Here you will find a list of simulation data generated at IMAU, including contac
 Here you will find links to publicly available ESM data including CMIP data and reanalysis. 
 
 **=> add climate explorer; add info on where on Lorenz the reanalysis data can be found**
+
+
+# Various practical issues
+
+Best Open Science practices for working with GitHUB repositories were discussed in [Meeting 1](https://github.com/UU-IMAU/Earth-System-Modelling/tree/master/ESM_for_Lunch_meetings/Meeting_1). 
