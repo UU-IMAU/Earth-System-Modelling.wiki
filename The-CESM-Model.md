@@ -16,6 +16,8 @@ General overview and documentation is found [here](https://www.cesm.ucar.edu/mod
 
 The discussion forum is found [here](https://bb.cgd.ucar.edu/cesm/). 
 
+A youtube playlist with about 20 presentations from the 2022 CESM tutorial is [here](https://www.youtube.com/playlist?list=PLsqhY3nFckOE9a6tHliDdeEKIXb78lqSk). 
+
 ### Ocean
 
 The Ocean component is the [Parallel Ocean Programme](https://www.cesm.ucar.edu/models/pop) (POP), user guide is [here](https://www2.cesm.ucar.edu/models/cesm1.0/pop2/doc/sci/POPRefManual.pdf). The upcoming CESM3 model will [use another ocean component](https://www.cesm.ucar.edu/models/cesm2/ocean), MOM. 
