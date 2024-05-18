@@ -16,7 +16,7 @@ General overview and documentation is found [here](https://www.cesm.ucar.edu/mod
 
 The discussion forum is found [here](https://bb.cgd.ucar.edu/cesm/). 
 
-A youtube playlist with about 20 presentations from the 2022 CESM tutorial is [here](https://www.youtube.com/playlist?list=PLsqhY3nFckOE9a6tHliDdeEKIXb78lqSk). 
+A youtube playlist with about 20 presentations from the 2022 CESM tutorial (some general ones, some about specific model components) is [here](https://www.youtube.com/playlist?list=PLsqhY3nFckOE9a6tHliDdeEKIXb78lqSk). 
 
 ### Ocean
 
