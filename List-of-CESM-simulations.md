@@ -1,12 +1,12 @@
 
-# PI, Present-day, and future simulations
+# Pre-Industrial, Present Day and Future simulations
 
-Last Update: 17 December 2020<br>
+Last Update: 1 June 2024<br>
 Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
 
-## Low-Res (LR) Pre-Industrial
+## Low resolution Pre-Industrial
 
 |Meta Attributes||
 | :------- | :----------- 
@@ -28,7 +28,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 </details>
 
 
-## Low-Res (LR) Present-Day
+## Low resolution Present Day
 
 |Meta Attributes||
 | :------- | :----------- 
@@ -47,7 +47,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
 
-## High-res (HR) Present-Day, RCP8.5, 4xCO2, Hosing
+## High resolution Present Day and Future
 
 |Meta Attributes||
 | :------- | :----------- 
@@ -70,7 +70,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
 
-## Ultra high-res (UHR) RCP8.5
+## Ultra high resolution Future
 
 |Meta Attributes||
 | :------- | :----------- 
