@@ -29,3 +29,28 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 | set2a_non0_mean_23TJS_DJFM.001 <br> set2a_non0_mean_23TJS_DJFM.002 set2a_non0_mean_23TJS_DJFM.003 <br> set2a_non0_mean_23TJS_DJFM.004 <br> set2a_non0_mean_23TJS_DJFM.005| 0300-0326 | Set of 5 ensemble members 001 until 005 restarted respectively from the december restartfiles of years 300, 305, 310, 315 and 320 of the control simulation 'run_henk_mixedbc' . Each simulation is forced with 23 TipJet (TJ) events in December-March and a Non-Zero mean, meaning that there is 0 extra forcing on non-TipJet days and on each day in the months April-November. Each member ran for 6 modelyears, the first 5  years with the TJ forcing and the last year with just the default present day forcing and without TJs |
 
 </details>
+
+
+## Low resolution Present Day 
+
+|Meta Attributes||
+| :------- | :----------- 
+|Projects|SAMOC (Stability of the Atlantic Meridional Ocean Circulation) 
+|Model version|pop2.1alpha_jan2005 
+|Resolution| 1° ocean
+|Archive location|`/archive/klipdccp/pop/pop2.1alpha_jan2005/`
+
+<details>
+  <summary markdown="span">Show simulations</summary>
+
+| Casename  | Years | Description |
+| --- | --- | --- |
+| x1_SAMOC_flux | 0075-1693 | Low resolution present day  control run with year 2000 initial conditions and atmospheric forcing  (= equivalent of the high resolution case  ‘run_henk_mixedbc’ but now for 1 degree case) |
+| x1_SAMOC_flux_1yr_with_dailies | 1690 | x1_SAMOC_flux restarted in year 1690 and run for 1 year with daily output (netcdf) |
+| x1_run_clim_closeddrake | 0575-1575 | Low resolution present day run which is the same as x1_SAMOC_flux but now with a closed Drake Passage. This run was started from the 0575-01 restart files of  run x1_SAMOC_flux |
+| x1_run_clim_closeddrake_extra_BOLUS | 1579 | This is x1_run_clim_closeddrake restarted in year 1579 and now writing out extra daily bolus fields for one year |
+| x1_SAMOC_greenland0.5Sv | 0575-1575 | Low resolution present day run with 0.5 Sv hosing around Greenland. This run was started from the 0575-01 restart files of  run x1_SAMOC_flux with same initial conditions and atmospheric forcings but in this run 0.5 Sv of freshwater was dumped (by enhanced run off) around Greenland. The runoff  is distributed in a realistic spatial and temporal pattern around the coast of Greenland inspired by studies of present-day runoff from the Greenland Ice Sheet. |
+| x1_SAMOC_greenland0.5Sv_restarted_reverse | 0620-0700 | This run was started from the 0620-01 restart files of  run x1_SAMOC_greenland0.5Sv but now with a negative 0.5 Sv freshwater forcing around Greenland (negative salt) |
+| x1_SAMOC_greenland0.5Sv_restarted_nohosing | 1575-2605 <br> 0620-0710 | This run was started from the 1575-01 restart files of  run x1_SAMOC_greenland0.5Sv but now without the 0.5Sv hosing around Greenland to test how quickly the MOC will recover. Later we also restarted it in year 620, to compare with x1_SAMOC_greenland0.5Sv_restarted_reverse |
+
+</details>
