@@ -3,7 +3,7 @@
 Last Update: 31 May 2024 <br>
 Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
-## High resolution Eocene 
+## High resolution Eocene (38Ma)
 
 |Meta Attributes||
 | :------- | :----------- 
@@ -23,7 +23,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 </details>
 
-## Low resolution Eocene 
+## Low resolution Eocene (38Ma)
 
 |Meta Attributes||
 | :------- | :----------- 
