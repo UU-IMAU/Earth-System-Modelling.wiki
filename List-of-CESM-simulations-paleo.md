@@ -1,10 +1,10 @@
-# Paleo simulations
+# Pliocene, Oligocene and Eocene simulations
 
-Last Update: 17 December 2020<br>
+Last Update: 1 June 2024<br>
 Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
-## Low-Res (LR) Pliocene
+## Low resolution Pliocene (5Ma)
 
 |Meta Attributes||
 | :------- | :----------- 
@@ -27,7 +27,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
 
-## Low-Res (LR) Oligocene 30Ma
+## Low resolution Oligocene (30Ma)
 
 |Meta Attributes||
 | :------- | :----------- 
@@ -48,7 +48,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
 
-## Low-Res (LR) Eocene 38Ma
+## Low resolution Eocene (38Ma)
 
 |Meta Attributes||
 | :------- | :----------- 
