@@ -75,7 +75,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 |Meta Attributes||
 | :------- | :----------- 
-|Project| NESSC-CESM  (Netherlands Earth System Science Center - Community Earth System Model project)
+|Project| NESSC-CESM <br> Netherlands Earth System Science Center - Community Earth System Model project
 |Model version|CESM1_0_4
 |Resolution|`f02_t12` (0.1° ocean/ice and 0.25° atmosphere/lnd)
 |Performed on|Cartesius (Bull) at SURF, Amsterdam 
