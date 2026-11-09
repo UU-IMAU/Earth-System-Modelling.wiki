@@ -18,6 +18,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 <details>
   <summary markdown="span">Show simulations</summary>
 
+
 |Casename |Years|Description | 
 | :------- | :----------- | :---|
 `b.PI_1pic_f19g16_NESSC_control` | `0001-3000` | Low resolution PI control run with 1x pre industrial concentrations (1pic) of CO2, CH4, N2O and CFKs. Overflows and tidal mixing are off.
@@ -83,8 +84,9 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 <details>
   <summary markdown="span">Show simulations</summary>
 
-|Casename |Years |Description | # TB |
-| :--- | :--- | :--- | :--- |
+
+|Casename |Years|Description | # TB
+| :------- | :---------------- | :---| :---|
 | **2002 ENSEMBLE SIMULATIONS** | | | |
 |`b.e10.B_RCP8.5_CO2_CAM5.f02_t12. spinup_from_lowres_2002-01`| <div align="center"> 2002 <br> 1&nbsp;jan&nbsp;-&nbsp;1&nbsp;dec </div>  | Pre '2002 ensemble' spinup simulation: Hybrid simulation using CO₂ concentrations following the RCP8.5 scenario, while other greenhouse gases (CH₄, N₂O and CFCs) are held fixed at year-2000 levels. Branched from the 2002-01 restart files of the lower-resolution RCP8.5 simulation (0.5° atmosphere/land), with the atmospheric and land restart files interpolated to the higher resolution. After a one-year spin-up (2002), the December 2002 restart files were used to initialize an ensemble of five simulations covering dec 2002 – dec 2007. This ensemble reproduces a period of relatively stable El Niño/La Niña conditions at higher atmospheric and land resolution, enabling high-resolution studies of hurricanes. | 0.9	
 |`b.e10.B_RCP8.5_CO2_CAM5.f02_t12. started_2002-12.001`| dec 2002 - dec 2012 | Ensemble member 1: First member of a five-member ensemble of ultra-high-resolution simulations (0.25° atmosphere/land), with CO₂ concentrations following the RCP8.5 scenario and other greenhouse gases (CH₄, N₂O and CFCs) held fixed at year-2000 levels. This branch simulation was initialized from the December 2002 restart files of b.e10.B_RCP8.5_CO2_CAM5.f02_t12.spinup_from_lowres_2002-01. | 8.3	
