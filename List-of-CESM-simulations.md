@@ -1,12 +1,12 @@
 
-# Pre-Industrial, Present Day and Future simulations
+# Pre Industrial, Present Day and Future simulations
 
 Last Update: 9 November 2026<br>
 Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
 
-## Low resolution Pre-Industrial
+## Low resolution Pre Industrial
 
 |Meta Attributes||
 | :------- | :----------- 
@@ -103,7 +103,15 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 |`b.e10.B_RCP8.5_CO2_CAM5.f02_t12. started_2092-12.005`|dec 2092 - dec 2097 | Ensemble member 5: Fifth member of a five-member ensemble of ultra-high-resolution simulations (0.25° atmosphere/land), with CO₂ concentrations following the RCP8.5 scenario and other greenhouse gases (CH₄, N₂O and CFCs) held fixed at year-2000 levels. This branch simulation was initialized from the December 2092 restart files of b.e10.B_RCP8.5_CO2_CAM5.f02_t12.spinup_from_lowres_2092-01, with a small perturbation applied to the atmospheric 500 hPa temperature field (December 5 minus December 1). | 3.8	
 </details>
 
+## Archive storage overview
 
+| Simulation group | Total storage |
+| :--- | ---: |
+| Low resolution Pre Industrial | .. TB |
+| Low resolution Present Day | .. TB |
+| High resolution Present Day and Future | .. TB |
+| Ultra high resolution Future | 44.7 TB |
+| **Grand Total** | **XXX TB** |
 
 
 
