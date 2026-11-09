@@ -73,7 +73,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 ## Ultra high resolution Future
 
-|Meta Attributes||
+|Meta Attributes|X|
 | :------- | :----------- 
 |Project| NESSC
 |Model version|CESM1_0_4
