@@ -5,7 +5,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 
 
-## Low resolution Future
+## Low resolution Stratospheric Aerosol Injection Future
 
 |Meta Attributes||
 | :------- | :----------- 
