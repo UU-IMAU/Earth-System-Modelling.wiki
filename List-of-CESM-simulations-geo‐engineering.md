@@ -19,7 +19,7 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
   <summary markdown="span">Show simulations</summary>
 
 |Casename |Years|Description | # TB
-| :------- | :---------------- | :---| :---| 
+| :------- | :--- | :-------------------- | :--- | 
 `b.e21.BSSP585cmip6.f09_g17.geo2020.01` | `2020-2057` | Low resolution SAI geoengineering experiment (from 2020). Stratospheric Aerosol Injection (SAI) initiated in 2020 under the SSP5-8.5 scenario, using a temperature-feedback control mechanism to restore and maintain global mean surface temperature (GMST) at pre-industrial levels. SAI deployment is adjusted annually based on the temperature deviation, its cumulative integral and a feedforward term. The integrator is reset when the target temperature is first reached to prevent excessive cooling. | `5.5`
    
 </details>
