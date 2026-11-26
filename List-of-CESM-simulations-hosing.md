@@ -88,18 +88,20 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 <table>
 <thead>
 <tr>
-<th width="25%">Casename</th>
-<th width="10%">Years</th>
-<th width="55%">Description</th>
-<th width="10%"># TB</th>
+<th>Casename</th>
+<th>Years</th>
+<th>Description</th>
+<th># TB</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
-  <code>b.e10.BRCP8.5_CN.f19_g17.</code><br>
-  <code>rcp8.5_future_start_500y_after_</code><br>
-  <code>branch_y1500.001</code>
+historical transient simulation
+<code>b.e10.B1850-2000.</code><br>
+<code>f19_g17.transient_</code><br>
+<code>start_500y_after_</code><br>
+<code>branch_y1500.001</code>  
 </td>
 
 <td>2006–2100</td>
