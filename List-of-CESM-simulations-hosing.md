@@ -245,28 +245,6 @@ Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). 
 </details>
 
 
-
-
-
-## Low resolution Future Transient
-
-|Meta Attributes||
-| :------- | :----------- 
-|Project|TAOC (Tipping of the Atlantic Ocean Circulation)
-|Model version|CESM1_0_5 
-|Resolution|`f19g16` (1° ocean/ice and 2° atmosphere/lnd)
-|Performed on|Snellius (Lenovo) at SURF, Amsterdam 
-|Archive location|`/archive/klipdccp/cesm/cesm1_0_5/f19_g17/`
-
-<details>
-  <summary markdown="span">Show simulations</summary>
-
-|Casename |Years|Description | # TB
-| :------- | :---------------- | :---| :---| 
-`b.e10.BRCP8.5_CN.f19_g17.rcp8.5_future_start_500y_after_branch_y1500.001` | `2006-2100` | Low resolution CESM RCP8.5 future transient experiment with constant North Atlantic freshwater hosing (0.45 Sv). Restarted from January 2006 restart files of the historical transient simulation b.e10.B1850-2000.f19_g17.transient_start_500y_after_branch_y1500.001. The North Atlantic freshwater hosing of 0.45 Sv (1500 × 0.0003 Sv) is maintained throughout the simulation. From 2006 onward, external boundary conditions follow the RCP8.5 scenario, including projected greenhouse gas concentrations, aerosol emissions, ozone changes and future land-use transitions, together with a repeating solar cycle and constant background volcanic aerosols. Designed to investigate the transient climate response and AMOC evolution under strong future greenhouse gas forcing and sustained North Atlantic freshwater hosing. | `XX`
-
-</details>
-
 ## Low resolution Future Transient
 
 |Meta Attributes||
