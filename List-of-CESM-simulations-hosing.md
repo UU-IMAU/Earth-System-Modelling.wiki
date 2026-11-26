@@ -90,8 +90,8 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 <tr>
 <th width="5%">Casename</th>
 <th width="5%">Years</th>
-<th width="85%">Description</th>
-<th width="5%"># TB</th>
+<th width="65%">Description</th>
+<th width="25%"># TB</th>
 </tr>
 </thead>
 <tbody>
