@@ -4,6 +4,163 @@
 Last Update: 25 November 2026<br>
 Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
+## Low resolution Pre-Industrial
+
+|Meta Attributes||
+| :------- | :----------- 
+|Project|TAOC (Tipping of the Atlantic Ocean Circulation)
+|Model version|CESM1_0_5 
+|Resolution|`f19g16` (1° ocean/ice and 2° atmosphere/lnd)
+|Performed on|Snellius (Lenovo) at SURF, Amsterdam 
+|Archive location|`/archive/klipdccp/cesm/cesm1_0_5/f19_g17/`
+
+<details>
+<summary>Show simulations</summary>
+
+<table>
+<thead>
+<tr>
+<th>Casename</th>
+<th>Years</th>
+<th>Description</th>
+<th># TB</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing.001</code>
+</td>
+<td><code>0001-4400</code></td>
+<td>
+Low resolution Pre-Industrial CESM hysteresis experiment. North Atlantic freshwater hosing (20°–50°N) gradually increased by 0.0003 Sv yr⁻¹ (years 1–2200), followed by a gradual decrease at the same rate. The freshwater perturbation was compensated by an opposing virtual salt flux applied throughout the rest of the global ocean (excluding marginal seas), ensuring zero globally integrated net freshwater perturbation. Designed to investigate AMOC hysteresis and recovery.
+</td>
+<td><code>123</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y600.001</code>
+</td>
+<td><code>600-2100</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 600, corresponding to a North Atlantic freshwater forcing of 0.18 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>22</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y1500.001</code>
+</td>
+<td><code>1500-3000</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.45 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 1500, corresponding to a North Atlantic freshwater forcing of 0.45 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>27</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y1550.001</code>
+</td>
+<td><code>1550-YYYY</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.465 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 1550, corresponding to a North Atlantic freshwater forcing of 0.465 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>XX</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y1600.001</code>
+</td>
+<td><code>1600-YYYY</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.48 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 1600, corresponding to a North Atlantic freshwater forcing of 0.48 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>XX</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y1650.001</code>
+</td>
+<td><code>1650-YYYY</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.495 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 1650, corresponding to a North Atlantic freshwater forcing of 0.495 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>XX</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y1700.001</code>
+</td>
+<td><code>1700-YYYY</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.51 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 1700, corresponding to a North Atlantic freshwater forcing of 0.51 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>XX</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y1750.001</code>
+</td>
+<td><code>1750-YYYY</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.525 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 1750, corresponding to a North Atlantic freshwater forcing of 0.525 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>XX</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y2900.001</code>
+</td>
+<td><code>2900-YYYY</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.45 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 2900, corresponding to a North Atlantic freshwater forcing of ((2200 - (2900 - 2200))*0.0003 = 0.45 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>XX</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.qe_hosing_</code><br>
+<code>branched_off_y3800.001</code>
+</td>
+<td><code>3800-YYYY</code></td>
+<td>
+Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). Branched from the quasi-equilibrium hysteresis simulation <code>b.e10.B1850.f19_g17.qe_hosing.001</code> at model year 3800, corresponding to a North Atlantic freshwater forcing of ((2200 - (3800 - 2200))*0.0003 = 0.18 Sv. The hosing was subsequently held constant to investigate the statistical equilibrium and stability of the AMOC. The freshwater forcing configuration, including the compensating virtual salt flux, is identical to that of the hysteresis experiment.
+</td>
+<td><code>XX</code></td>
+</tr>
+
+</tbody>
+</table>
+
+</details>
 
 
 ## Low resolution Pre-Industrial
