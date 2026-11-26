@@ -73,6 +73,16 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 </details>
 
+## Low resolution Future Transient
+
+|Meta Attributes||
+| :------- | :----------- 
+|Project|TAOC (Tipping of the Atlantic Ocean Circulation)
+|Model version|CESM1_0_5 
+|Resolution|`f19g16` (1° ocean/ice and 2° atmosphere/lnd)
+|Performed on|Snellius (Lenovo) at SURF, Amsterdam 
+|Archive location|`/archive/klipdccp/cesm/cesm1_0_5/f19_g17/`
+
 <details>
 <summary>Show simulations</summary>
 <table>
