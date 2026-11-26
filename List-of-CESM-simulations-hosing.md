@@ -222,7 +222,7 @@ Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). 
 |Archive location|`/archive/klipdccp/cesm/cesm1_0_5/f19_g17/`
 
 <details>
-  <summary markdown="span">Show simulations</summary>
+<summary>Show simulations</summary>
 
 <table>
   <thead>
@@ -289,7 +289,7 @@ Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). 
   </tbody>
 </table>
 
-
+</details>
 
 
 
