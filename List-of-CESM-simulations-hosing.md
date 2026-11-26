@@ -245,7 +245,7 @@ Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). 
 </details>
 
 
-## Low resolution Future Transient
+## Low resolution Future RCP8.5 Transient
 
 |Meta Attributes||
 | :------- | :----------- 
