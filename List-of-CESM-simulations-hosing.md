@@ -96,7 +96,14 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 </thead>
 <tbody>
 <tr>
-<td><code>b.e10.BRCP8.5_CN.f19_g17.rcp8.5_future_start_500y_after_branch_y1500.001</code></td>
+<td>
+  <code>b.e10.BRCP8.5_</code><br>
+  <code>CN.f19_g17.</code><br>
+  <code>rcp8.5_future_</code><br>
+  <code>start_500y_after_</code><br>
+  <code>branch_y1500.001</code>
+</td>
+
 <td>2006–2100</td>
 <td>
 Low resolution CESM RCP8.5 future transient experiment with constant North Atlantic freshwater hosing (0.45 Sv).
