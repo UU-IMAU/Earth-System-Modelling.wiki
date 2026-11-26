@@ -72,3 +72,36 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 `b.e10.BRCP8.5_CN.f19_g17.rcp8.5_future_start_500y_after_branch_y1500.001` | `2006-2100` | Low resolution CESM RCP8.5 future transient experiment with constant North Atlantic freshwater hosing (0.45 Sv). Restarted from January 2006 restart files of the historical transient simulation b.e10.B1850-2000.f19_g17.transient_start_500y_after_branch_y1500.001. The North Atlantic freshwater hosing of 0.45 Sv (1500 × 0.0003 Sv) is maintained throughout the simulation. From 2006 onward, external boundary conditions follow the RCP8.5 scenario, including projected greenhouse gas concentrations, aerosol emissions, ozone changes and future land-use transitions, together with a repeating solar cycle and constant background volcanic aerosols. Designed to investigate the transient climate response and AMOC evolution under strong future greenhouse gas forcing and sustained North Atlantic freshwater hosing. | `XX`
 
 </details>
+
+<details>
+<summary>Show simulations</summary>
+<table>
+<thead>
+<tr>
+<th width="30%">Casename</th>
+<th width="12%">Years</th>
+<th width="48%">Description</th>
+<th width="10%"># TB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>b.e10.BRCP8.5_CN.f19_g17.rcp8.5_future_start_500y_after_branch_y1500.001</code></td>
+<td>2006–2100</td>
+<td>
+Low resolution CESM RCP8.5 future transient experiment with constant North Atlantic freshwater hosing (0.45 Sv).
+
+Restarted from January 2006 restart files of the historical transient simulation b.e10.B1850-2000.f19_g17.transient_start_500y_after_branch_y1500.001.
+
+The North Atlantic freshwater hosing of 0.45 Sv (1500 × 0.0003 Sv) is maintained throughout the simulation.
+
+From 2006 onward, external boundary conditions follow the RCP8.5 scenario, including projected greenhouse gas concentrations, aerosol emissions, ozone changes and future land-use transitions, together with a repeating solar cycle and constant background volcanic aerosols.
+
+Designed to investigate the transient climate response and AMOC evolution under strong future greenhouse gas forcing and sustained North Atlantic freshwater hosing.
+</td>
+<td><code>XX</code></td>
+</tr>
+</tbody>
+</table>
+
+</details>
