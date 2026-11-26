@@ -78,10 +78,10 @@ Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 <table>
 <thead>
 <tr>
-<th width="30%">Casename</th>
-<th width="12%">Years</th>
-<th width="48%">Description</th>
-<th width="10%"># TB</th>
+<th width="10%">Casename</th>
+<th width="5%">Years</th>
+<th width="80%">Description</th>
+<th width="5%"># TB</th>
 </tr>
 </thead>
 <tbody>
