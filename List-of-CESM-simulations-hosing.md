@@ -293,7 +293,8 @@ Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). 
 <tr>
 <td>
 <code>b.e10.BRCP8.5_CN.</code><br>
-<code>f19_g17.rcp8.5_future_</code><br>
+<code>f19_g17.</code><br>
+<code>rcp8.5_future_</code><br>
 <code>start_500y_after_</code><br>
 <code>branch_y1500.001</code>
 </td>
