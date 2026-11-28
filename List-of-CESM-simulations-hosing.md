@@ -1,7 +1,7 @@
 
 # Hosing simulations
 
-Last Update: 25 November 2026<br>
+Last Update: 28 November 2026<br>
 Contact Person: Michael Kliphuis (m.kliphuis@uu.nl)
 
 ## Low resolution Pre-Industrial
@@ -162,6 +162,62 @@ Low resolution Pre-industrial CESM constant-hosing branch experiment (0.18 Sv). 
 
 </details>
 
+## Low resolution Pre-Industrial without Amazon Rainforest
+
+|Meta Attributes||
+| :------- | :----------- 
+|Project|TAOC (Tipping of the Atlantic Ocean Circulation)
+|Model version|CESM1_0_5 
+|Resolution|`f19g16` (1° ocean/ice and 2° atmosphere/lnd)
+|Performed on|Snellius (Lenovo) at SURF, Amsterdam 
+|Archive location|`/archive/klipdccp/cesm/cesm1_0_5/f19_g17/`
+
+<details>
+<summary>Show simulations</summary>
+
+<table>
+<thead>
+<tr>
+<th>Casename</th>
+<th>Years</th>
+<th>Description</th>
+<th># TB</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.no_amazon_</code><br>
+<code>start_500y_after_</code><br>
+<code>branch_y600.001</code>
+</td>
+<td><code>1100-2100</code></td>
+<td>
+Low resolution Pre-industrial CESM Amazon dieback experiment (F_H = 0.18 Sv): Branched from the equilibrated CESM simulation with constant North Atlantic freshwater hosing of 0.18 Sv (<code>b.e10.B1850.f19_g17.qe_hosing_branched_off_y600.001</code>). The North Atlantic freshwater hosing of <code>0.18 Sv (600 × 0.0003 Sv)</code> is maintained throughout the simulation. The Amazon rainforest was removed (i.e. rainforest is changed into grass) to simulate large-scale Amazon dieback, allowing investigation of its impact on freshwater fluxes and potential interactions with AMOC stability. Part of a study on AMOC–Amazon interactions and potential tipping cascades.
+</td>
+<td><code>18</code></td>
+</tr>
+
+<tr>
+<td>
+<code>b.e10.B1850.</code><br>
+<code>f19_g17.no_amazon_</code><br>
+<code>start_500y_after_</code><br>
+<code>branch_y1500.001</code>
+</td>
+<td><code>2000-3000</code></td>
+<td>
+Low resolution Pre-industrial CESM Amazon dieback experiment (F_H = 0.45 Sv): Branched from the equilibrated CESM simulation with constant North Atlantic freshwater hosing of 0.45 Sv (<code>b.e10.B1850.f19_g17.qe_hosing_branched_off_y1500.001</code>). The North Atlantic freshwater hosing of <code>0.45 Sv (1500 × 0.0003 Sv)</code> is maintained throughout the simulation. The Amazon rainforest was removed (i.e. rainforest is changed into grass) to simulate large-scale Amazon dieback, allowing investigation of its impact on freshwater fluxes and potential interactions with AMOC stability. Part of a study on AMOC–Amazon interactions and potential tipping cascades.
+</td>
+<td><code>18</code></td>
+</tr>
+
+</tbody>
+</table>
+
+</details>
 
 
 ## Low resolution Historical Transient
