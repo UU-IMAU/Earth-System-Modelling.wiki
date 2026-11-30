@@ -354,7 +354,7 @@ Low resolution CESM RCP2.6 future transient experiment with constant North Atlan
 <td><code>2100–2500</code></td>
 
 <td>
-<code>b.e10.BRCP2.6_CN.f19_g17.rcp2.6_future_start_500y_after_branch_y1500.001</code> (previous run) is extended beyond 2100 by maintaining the year-2100 RCP2.6 greenhouse gas concentrations and extending the prescribed aerosol, aerosol deposition, ozone, solar, nitrogen deposition and dynamic vegetation forcing datasets. Where applicable, forcing fields are held at their year-2100 values or repeated cyclically using the final available forcing year. The North Atlantic freshwater hosing of <code>0.45 Sv (1500 × 0.0003 Sv)</code> is maintained throughout the simulation. This extension allows investigation of the long-term climate response and AMOC evolution under sustained North Atlantic freshwater hosing beyond the end of the original RCP2.6 scenario.
+b.e10.BRCP2.6_CN.f19_g17.rcp2.6_future_start_500y_after_branch_y1500.001 (previous run) is extended beyond 2100 by maintaining the year-2100 RCP2.6 greenhouse gas concentrations and extending the prescribed aerosol, aerosol deposition, ozone, solar, nitrogen deposition and dynamic vegetation forcing datasets. Where applicable, forcing fields are held at their year-2100 values or repeated cyclically using the final available forcing year. The North Atlantic freshwater hosing of <code>0.45 Sv (1500 × 0.0003 Sv)</code> is maintained throughout the simulation. This extension allows investigation of the long-term climate response and AMOC evolution under sustained North Atlantic freshwater hosing beyond the end of the original RCP2.6 scenario.
 </td>
 
 <td><code>7.1</code><br><br>X</td>
