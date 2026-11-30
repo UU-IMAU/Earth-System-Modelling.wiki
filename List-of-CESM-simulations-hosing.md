@@ -348,7 +348,8 @@ b.e10.BRCP2.6_CN.f19_g17.rcp2.6_future_start_y2100_extended_1500_branch.001
 <code>b.e10.BRCP2.6_CN.</code><br>
 <code>f19_g17.</code><br>
 <code>rcp2.6_future_</code><br>
-<code>start_y2100_extended_</code><br>
+<code>start_y2100_</code><br>
+<code>extended_</code><br>
 <code>1500_branch.001</code>
 </td>
 
