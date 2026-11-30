@@ -341,8 +341,6 @@ Low resolution CESM RCP2.6 future transient experiment with constant North Atlan
 
 <td><code>1.8</code><br><br>X</td>
 </tr>
-
-b.e10.BRCP2.6_CN.f19_g17.rcp2.6_future_start_y2100_extended_1500_branch.001
 <tr>
 <td>
 <code>b.e10.BRCP2.6_CN.</code><br>
