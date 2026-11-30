@@ -314,19 +314,13 @@ Low resolution Pre-industrial CESM Amazon dieback experiment (F_H = 0.45 Sv): Br
 <details>
 <summary>Show simulations</summary>
 
-<table>
-<colgroup>
-  <col style="width: 35%;">
-  <col style="width: 12%;">
-  <col style="width: 43%;">
-  <col style="width: 10%;">
-</colgroup>
+<table width="100%">
 <thead>
 <tr>
-<th>Casename</th>
-<th>Years</th>
-<th>Description</th>
-<th># TB</th>
+<th width="15%">Casename</th>
+<th width="7%">Years</th>
+<th width="72%">Description</th>
+<th width="6%"># TB</th>
 </tr>
 </thead>
 <tbody>
